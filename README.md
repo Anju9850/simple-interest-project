@@ -12,3 +12,6 @@ Make executable and run:
 ```bash
 chmod +x simple-interest.sh
 ./simple-interest.sh principal rate time
+
+
+Note: Fixed a small typo in README.
